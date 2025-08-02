@@ -1,0 +1,1 @@
+import{j as s,P as e}from"./index-X3Pfp6XF.js";const o=({height:r,width:t,border:i})=>s.jsx(s.Fragment,{children:s.jsx("div",{className:"skeleton",style:{width:t||"100%",height:r||"100px",borderRadius:i||"8px"}})});o.propTypes={width:e.string,height:e.string,border:e.string};export{o as L};
